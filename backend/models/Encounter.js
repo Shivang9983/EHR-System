@@ -1,7 +1,6 @@
 const mongoose = require('mongoose');
 
-// The clinical encounter represents a single visit where the doctor charts symptoms,
-// performs vital checkups, and writes notes/prescriptions.
+
 const encounterSchema = new mongoose.Schema(
   {
     patientId: {
